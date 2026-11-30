@@ -113,6 +113,8 @@ A student-opportunity platform for evidence-based verification, eligibility inte
 </tr>
 </table>
 
+> **Portfolio release note · 30 November 2026:** These links are project demos and previews, not a blanket production-readiness claim. SunFix's public Vercel deployment tracks `main`, while cloud sync and AI remain gated pending App Check verification. WattScape's public deployment is the frontend demo; its Spring Boot, PostgreSQL and Keycloak live mode still needs hosted acceptance. Several Render previews (FloodGuard AI, ShasthoNote AI, BlogSpace Full Stack, ProofPath AI and AccessPath) are behind their current GitHub `main` branches or awaiting release verification. AccessPath's release remains blocked by its dependency-audit CI failure. Echoes of the Dark is currently aligned with its deployed source.
+
 <details>
 <summary><strong>Explore Additional Projects & Open-Source Contributions</strong></summary>
 
