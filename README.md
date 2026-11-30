@@ -119,6 +119,7 @@ A student-opportunity platform for evidence-based verification, eligibility inte
 | Project | Focus | Technologies | Repository |
 |---|---|---|---|
 | SortSight AI | AI-assisted waste sorting and material recovery prototype | TypeScript, React, Node.js, SQLite | [Code](https://github.com/fahim1252375-maker/sortsight-ai) |
+| Echoes of the Dark | 3D acoustic-spatial puzzle-adventure browser game with sonar-driven exploration and accessibility options | React, TypeScript, Three.js, Express, MongoDB | [Code](https://github.com/fahim1252375-maker/echoes-of-the-dark-3) · [Devpost](https://devpost.com/software/echoes-of-the-dark) |
 | ProofPath AI 4.0 candidate | Read-only student-opportunity intelligence demo; separate from the currently hosted earlier version | TypeScript, React, Node.js, SQLite | [Code](https://github.com/fahim1252375-maker/proofpath-ai-latest-version) |
 | BlogSpace Full Stack | Authenticated blogging application | Node.js, Express, TypeScript, MongoDB | [Code](https://github.com/fahim1252375-maker/blogspace-fullstack) |
 | BlogSpace Frontend | Responsive browser-local blogging UI demo | HTML, CSS, JavaScript, Vite | [Code](https://github.com/fahim1252375-maker/blog-application-frontend) |
