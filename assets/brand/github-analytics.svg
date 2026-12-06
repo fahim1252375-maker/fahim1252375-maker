@@ -1,29 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="330" viewBox="0 0 1100 330" role="img" aria-labelledby="title desc">
-<title id="title">GitHub activity snapshot for Fahim</title>
-<desc id="desc">A public activity snapshot dated December 6, 2026: 16 public repositories including forks, 2 merged Neo.mjs pull requests, and 1 open Microsoft ML for Beginners pull request.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="326" viewBox="0 0 1100 326" role="img" aria-labelledby="title desc">
+<title id="title">Engineering snapshot for Fahim</title>
+<desc id="desc">Dated public snapshot for December 6, 2026: 17 public repositories including forks, two merged Neo.mjs pull requests, and one open Microsoft ML-For-Beginners pull request.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0D1117"/><stop offset="1" stop-color="#132B49"/></linearGradient>
-  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#30363D" stroke-opacity=".45"/></pattern>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#142B43"/></linearGradient>
+<pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#9DB7D1" stroke-opacity=".08"/></pattern>
+<linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#62B0FF"/><stop offset="1" stop-color="#8BE9C1"/></linearGradient>
 </defs>
-<rect width="1100" height="330" rx="22" fill="url(#bg)"/>
-<rect width="1100" height="330" rx="22" fill="url(#grid)"/>
-<text x="54" y="54" fill="#8B949E" font-family="Inter,Arial,sans-serif" font-size="14" letter-spacing="3">GITHUB ACTIVITY / PUBLIC SNAPSHOT</text>
-<text x="1046" y="54" fill="#8B949E" font-family="Inter,Arial,sans-serif" font-size="13" text-anchor="end">06 DEC 2026</text>
+<rect width="1100" height="326" rx="22" fill="url(#bg)"/><rect width="1100" height="326" rx="22" fill="url(#grid)"/>
+<text x="52" y="49" fill="#A8BDD1" font-family="Arial,sans-serif" font-size="13" letter-spacing="3">ENGINEERING SNAPSHOT / PUBLIC EVIDENCE</text>
+<text x="1048" y="49" fill="#8FC7FF" font-family="Arial,sans-serif" font-size="12" text-anchor="end">06 DEC 2026</text>
+<path d="M52 68H1048" stroke="url(#line)" stroke-width="2" opacity=".8"/>
 <g>
-<rect x="48" y="82" width="316" height="174" rx="16" fill="#161B22" stroke="#30363D"/>
-<rect x="392" y="82" width="316" height="174" rx="16" fill="#161B22" stroke="#30363D"/>
-<rect x="736" y="82" width="316" height="174" rx="16" fill="#161B22" stroke="#30363D"/>
-<text x="76" y="139" fill="#58A6FF" font-family="Inter,Arial,sans-serif" font-size="48" font-weight="700">17</text>
-<text x="76" y="177" fill="#F0F6FC" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="600">PUBLIC REPOSITORIES · INCL. FORKS</text>
-<text x="76" y="209" fill="#8B949E" font-family="Inter,Arial,sans-serif" font-size="13">Public account listing · includes forks</text>
-<text x="420" y="139" fill="#3FB950" font-family="Inter,Arial,sans-serif" font-size="48" font-weight="700">02</text>
-<text x="420" y="177" fill="#F0F6FC" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="600">MERGED UPSTREAM PRs</text>
-<text x="420" y="209" fill="#8B949E" font-family="Inter,Arial,sans-serif" font-size="13">Neo.mjs · #20746 and #20785</text>
-<text x="764" y="139" fill="#D2A8FF" font-family="Inter,Arial,sans-serif" font-size="48" font-weight="700">01</text>
-<text x="764" y="177" fill="#F0F6FC" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="600">OPEN UPSTREAM PR</text>
-<text x="764" y="209" fill="#8B949E" font-family="Inter,Arial,sans-serif" font-size="13">Microsoft ML-For-Beginners · #1082</text>
+<rect x="48" y="91" width="316" height="165" rx="16" fill="#101D2D" stroke="#35506B"/><rect x="392" y="91" width="316" height="165" rx="16" fill="#101D2D" stroke="#35506B"/><rect x="736" y="91" width="316" height="165" rx="16" fill="#101D2D" stroke="#35506B"/>
+<text x="76" y="151" fill="#8FC7FF" font-family="Arial,sans-serif" font-size="48" font-weight="700">17</text><text x="76" y="190" fill="#F3F7FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">PUBLIC REPOSITORIES</text><text x="76" y="218" fill="#9EB1C4" font-family="Arial,sans-serif" font-size="12">Includes forks</text>
+<text x="420" y="151" fill="#8BE9C1" font-family="Arial,sans-serif" font-size="48" font-weight="700">02</text><text x="420" y="190" fill="#F3F7FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">MERGED UPSTREAM PRs</text><text x="420" y="218" fill="#9EB1C4" font-family="Arial,sans-serif" font-size="12">Neo.mjs · #20746 and #20785</text>
+<text x="764" y="151" fill="#D8B4FE" font-family="Arial,sans-serif" font-size="48" font-weight="700">01</text><text x="764" y="190" fill="#F3F7FC" font-family="Arial,sans-serif" font-size="16" font-weight="700">OPEN UPSTREAM PR</text><text x="764" y="218" fill="#9EB1C4" font-family="Arial,sans-serif" font-size="12">Microsoft ML-For-Beginners · #1082</text>
 </g>
-<path d="M54 282H1046" stroke="#30363D"/>
-<text x="54" y="307" fill="#8B949E" font-family="Inter,Arial,sans-serif" font-size="12">Static snapshot · counts are not live API metrics</text>
-<text x="1046" y="307" fill="#58A6FF" font-family="Inter,Arial,sans-serif" font-size="12" text-anchor="end">github.com/fahim1252375-maker</text>
+<path d="M52 280H1048" stroke="#35506B"/><text x="52" y="305" fill="#9EB1C4" font-family="Arial,sans-serif" font-size="12">Static snapshot · not a live metrics feed</text><text x="1048" y="305" fill="#8FC7FF" font-family="Arial,sans-serif" font-size="12" text-anchor="end">github.com/fahim1252375-maker</text>
 </svg>
