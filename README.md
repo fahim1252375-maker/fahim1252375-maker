@@ -36,10 +36,36 @@ I work primarily with JavaScript, TypeScript, React, Node.js, Express, MongoDB, 
 <tr>
 <td width="50%" valign="top">
 
+### ProofPath AI 4.0
+<a href="https://github.com/fahim1252375-maker/proofpath-ai-latest-version"><img src="https://img.shields.io/badge/SOURCE-CANDIDATE-161B22?style=flat-square&labelColor=161B22&color=58A6FF" alt="Current source candidate" /></a>
+
+A student-opportunity workspace for organizing listings, checking eligibility against structured criteria, tracking applications, and reviewing submitted evidence with explicit uncertainty. The current no-cost candidate does not claim independent source verification; Gemini is disabled by default.
+
+<sub>React 19 · TypeScript · Express · SQLite · Zod</sub>
+
+[Current source candidate &lt;/&gt;](https://github.com/fahim1252375-maker/proofpath-ai-latest-version) · [Earlier hosted 3.0 preview ↗](https://proofpath-ai-demo.onrender.com)
+
+</td>
+<td width="50%" valign="top">
+
+### WattScape
+<a href="https://watt-scape.vercel.app"><img src="https://img.shields.io/badge/FRONTEND-DEMO-161B22?style=flat-square&labelColor=161B22&color=58A6FF" alt="Frontend demo" /></a>
+
+A 3D building-resource twin exploring spatial assets, energy, and facilities workflows. The public frontend uses clearly labelled demo fixtures; its API and identity stack are documented for local development, not production deployment.
+
+<sub>React · TypeScript · Three.js · Spring Boot · Java · PostgreSQL · Keycloak</sub>
+
+[Frontend demo ↗](https://watt-scape.vercel.app) · [Code &lt;/&gt;](https://github.com/fahim1252375-maker/WattScape)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### SunFix AI
 <a href="https://sunfix-ai.vercel.app/"><img src="https://img.shields.io/badge/PREVIEW-3FB950?style=flat-square&labelColor=161B22" alt="Preview" /></a>
 
-An evidence-first solar diagnostics and field-service workspace with an interactive digital twin, offline workflows, and safety-aware repair records.
+A solar asset and field-service PWA with an interactive 3D digital twin, offline workflows, and diagnostic/service-record concepts. Demo telemetry, fault scenarios, and AI explanations are simulated unless connected to verified live systems.
 
 <sub>React 19 · TypeScript · Vite · Tailwind CSS · Three.js · Firebase · IndexedDB</sub>
 
@@ -48,72 +74,20 @@ An evidence-first solar diagnostics and field-service workspace with an interact
 </td>
 <td width="50%" valign="top">
 
-### WattScape
-<a href="https://watt-scape.vercel.app"><img src="https://img.shields.io/badge/DEMO-3FB950?style=flat-square&labelColor=161B22" alt="Demo" /></a>
-
-An intelligent 3D building resource twin exploring energy, asset, spatial, and facilities operations through an interactive workspace.
-
-<sub>React · TypeScript · Three.js · Spring Boot · Java · PostgreSQL · Keycloak</sub>
-
-[Demo ↗](https://watt-scape.vercel.app) · [Code &lt;/&gt;](https://github.com/fahim1252375-maker/WattScape)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### FloodGuard AI
 <a href="https://floodguard-ai-39jz.onrender.com"><img src="https://img.shields.io/badge/PREVIEW-3FB950?style=flat-square&labelColor=161B22" alt="Preview" /></a>
 
-A bilingual flood-preparedness and community-health decision-support prototype for north-eastern Bangladesh, with transparent data provenance and preparedness workflows.
+A bilingual flood-preparedness and community-health prototype for north-eastern Bangladesh, with regional context, preparedness workflows, and transparent demonstration data.
 
 <sub>React · TypeScript · Node.js · SQLite · Leaflet</sub>
 
 [Preview ↗](https://floodguard-ai-39jz.onrender.com) · [Code &lt;/&gt;](https://github.com/fahim1252375-maker/floodguard-ai)
 
 </td>
-<td width="50%" valign="top">
-
-### AccessPath
-<a href="https://github.com/fahim1252375-maker/AccessPath-Full-Stack"><img src="https://img.shields.io/badge/PROJECT-REPOSITORY-161B22?style=flat-square&labelColor=161B22&color=58A6FF" alt="Repository" /></a>
-
-A campus accessibility platform exploring trust-first route planning, community barrier reports, indoor navigation, and facilities workflows.
-
-<sub>React · TypeScript · Node.js · MongoDB · Leaflet</sub>
-
-[Repository &lt;/&gt;](https://github.com/fahim1252375-maker/AccessPath-Full-Stack)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ShasthoNote AI
-<a href="https://shasthonote-ai.onrender.com"><img src="https://img.shields.io/badge/PREVIEW-3FB950?style=flat-square&labelColor=161B22" alt="Preview" /></a>
-
-A Bangla-English personal health-information workspace for organising records before clinical conversations.
-
-<sub>React · TypeScript · Firebase · Node.js · Gemini</sub>
-
-[Preview ↗](https://shasthonote-ai.onrender.com) · [Code &lt;/&gt;](https://github.com/fahim1252375-maker/shasthonote-ai)
-
-</td>
-<td width="50%" valign="top">
-
-### ProofPath AI
-<a href="https://proofpath-ai-demo.onrender.com"><img src="https://img.shields.io/badge/PREVIEW-3FB950?style=flat-square&labelColor=161B22" alt="Preview" /></a>
-
-A student-opportunity platform for evidence-based verification, eligibility intelligence, and application management.
-
-<sub>React · TypeScript · Node.js · SQLite · Zod</sub>
-
-[Preview ↗](https://proofpath-ai-demo.onrender.com) · [Code &lt;/&gt;](https://github.com/fahim1252375-maker/proofpath-ai)
-
-</td>
 </tr>
 </table>
 
-> **Portfolio release note · 30 November 2026:** These links are project demos and previews, not a blanket production-readiness claim. SunFix's public Vercel deployment tracks `main`, while cloud sync and AI remain gated pending App Check verification. WattScape's public deployment is the frontend demo; its Spring Boot, PostgreSQL and Keycloak live mode still needs hosted acceptance. Several Render previews (FloodGuard AI, ShasthoNote AI, BlogSpace Full Stack, ProofPath AI and AccessPath) are behind their current GitHub `main` branches or awaiting release verification. AccessPath's release remains blocked by its dependency-audit CI failure. Echoes of the Dark is currently aligned with its deployed source.
+> **Project status · 6 December 2026:** These links include prototypes and hosted previews; a public URL is not a production-readiness claim. ProofPath AI 4.0 is a source candidate and has not been deployed to the existing Render service, which tracks the separate `proofpath-ai` repository. SunFix's cross-device Firestore sync and cloud AI remain gated pending production App Check verification. WattScape's API/Keycloak stack is documented as a local-development setup, not a production deployment. Each repository README describes its current scope, verification status, and limitations.
 
 <details>
 <summary><strong>Explore Additional Projects & Open-Source Contributions</strong></summary>
@@ -122,7 +96,8 @@ A student-opportunity platform for evidence-based verification, eligibility inte
 |---|---|---|---|
 | SortSight AI | AI-assisted waste sorting and material recovery prototype | TypeScript, React, Node.js, SQLite | [Code](https://github.com/fahim1252375-maker/sortsight-ai) |
 | Echoes of the Dark | 3D acoustic-spatial puzzle-adventure browser game with sonar-driven exploration and accessibility options | React, TypeScript, Three.js, Express, MongoDB | [Code](https://github.com/fahim1252375-maker/echoes-of-the-dark-3) · [Devpost](https://devpost.com/software/echoes-of-the-dark) |
-| ProofPath AI 4.0 candidate | Read-only student-opportunity intelligence demo; separate from the currently hosted earlier version | TypeScript, React, Node.js, SQLite | [Code](https://github.com/fahim1252375-maker/proofpath-ai-latest-version) |
+| AccessPath | Campus accessibility prototype exploring route planning and community barrier reports | React, TypeScript, Node.js, MongoDB, Leaflet | [Code](https://github.com/fahim1252375-maker/AccessPath-Full-Stack) · [Devpost](https://devpost.com/software/accesspath-j9c73u) |
+| ShasthoNote AI | Bangla-English personal health-information workspace prototype | React, TypeScript, Firebase, Node.js | [Code](https://github.com/fahim1252375-maker/shasthonote-ai) · [Devpost](https://devpost.com/software/shasthonote-ai) |
 | BlogSpace Full Stack | Authenticated blogging application | Node.js, Express, TypeScript, MongoDB | [Code](https://github.com/fahim1252375-maker/blogspace-fullstack) |
 | BlogSpace Frontend | Responsive browser-local blogging UI demo | HTML, CSS, JavaScript, Vite | [Code](https://github.com/fahim1252375-maker/blog-application-frontend) |
 | Cinnamon Restaurant Website | Responsive restaurant website concept | HTML, CSS, JavaScript | [Code](https://github.com/fahim1252375-maker/restaurant-website-frontend) |
@@ -136,8 +111,8 @@ A student-opportunity platform for evidence-based verification, eligibility inte
 
 - **Neo.mjs — two merged pull requests:** [#20746](https://github.com/neomjs/neo/pull/20746) and [#20785](https://github.com/neomjs/neo/pull/20785).
 - **Microsoft ML-For-Beginners — open contribution:** [PR #1082](https://github.com/microsoft/ML-For-Beginners/pull/1082), awaiting maintainer review.
-- Independent builder in 5+ hackathons, including Devpost events.
-- Active member of The Earth Foundation.
+- Hackathon participant building and presenting student projects through Devpost and other builder programmes.
+- Earth Foundation Ambassador-Elect at Blue Bird High School & College.
 
 ## TECHNOLOGY
 
@@ -181,7 +156,7 @@ A student-opportunity platform for evidence-based verification, eligibility inte
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/fahim1252375-maker/fahim1252375-maker/main/assets/brand/github-analytics.svg" width="100%" alt="GitHub activity snapshot: 16 public repositories including forks, 2 merged Neo.mjs pull requests, and 1 open Microsoft ML-For-Beginners pull request, as of 30 November 2026" />
+<img src="https://raw.githubusercontent.com/fahim1252375-maker/fahim1252375-maker/main/assets/brand/github-analytics.svg" width="100%" alt="GitHub activity snapshot: 17 public repositories including forks, 2 merged Neo.mjs pull requests, and 1 open Microsoft ML-For-Beginners pull request, as of 6 December 2026" />
 
 </div>
 
