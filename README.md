@@ -12,7 +12,7 @@ I am a Higher Secondary Science student at Blue Bird High School & College in Sy
 
 I learn through building, testing, documenting and refining complete applications. Project descriptions distinguish implemented workflows from prototypes, synthetic data, optional integrations and capabilities that still need operational validation.
 
-**Connect:** [Portfolio](https://grand-starlight-0c4115.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/md-minhazur-rahman-fahim-469b03447/) · [Devpost](https://devpost.com/fahim1252375) · [Resume (PDF)](./FAHIM-Developer-Resume.pdf) · [Resume (Markdown)](./RESUME.md) · [Email](mailto:fahim1252375@icloud.com)
+**Connect:** [Portfolio](https://grand-starlight-0c4115.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/md-minhazur-rahman-fahim-469b03447/) · [Devpost](https://devpost.com/fahim1252375) · [Resume (Markdown)](./RESUME.md) · [Email](mailto:fahim1252375@icloud.com)
 
 ---
 
