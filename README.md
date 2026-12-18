@@ -6,7 +6,7 @@
 
 I’m a Higher Secondary Science student from Sylhet, Bangladesh, building full-stack applications and exploring applied AI. My projects focus on accessible education, environmental sustainability and practical technology for local communities. I work primarily with TypeScript, React and Node.js while strengthening my foundations in Python, C++, machine learning and computer vision.
 
-**Portfolio:** [Website](https://grand-starlight-0c4115.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/md-minhazur-rahman-fahim-469b03447/) · [Devpost](https://devpost.com/fahim1252375) · [Resume (Markdown)](./RESUME.md) · [Email](mailto:fahim1252375@icloud.com)
+**Portfolio:** [Website](https://grand-starlight-0c4115.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/md-minhazur-rahman-fahim-469b03447/) · [Devpost](https://devpost.com/fahim1252375) · [Resume (PDF)](./FAHIM-Developer-Resume.pdf) · [Resume (Markdown)](./RESUME.md) · [Email](mailto:fahim1252375@icloud.com)
 
 ---
 
